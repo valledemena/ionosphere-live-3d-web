@@ -1,6 +1,6 @@
 # DW.3 — Pre-registro: extraer `solarWindColor` de `IonosphereScene.tsx`
 
-> Estado: **PRE-REGISTRO** — pendiente de acta de GLM y GO de David antes
+> Estado: **PRE-REGISTRO** — pendiente de acta de GLM y GO del responsable del proyecto antes
 > de tocar código.
 > Repo: `valledemena/ionosphere-live-3d-web`. Head exacto:
 > **`118c7e9766c516d767500cc4ff27cac875580151`** (`main` tras DW.2).
@@ -70,8 +70,8 @@ Cualquier desviación = FAIL, sin merge.
   `118c7e9..<head del change>`, con sha256 publicado en INTERCAMBIO y
   `git bundle verify`. El bundle DW.2 (`dw2-web-0961a57-f746654.bundle`,
   2 778 B, sha256 `a0e9ec88…`) sigue en
-  `INTERCAMBIO/work/` a la espera de entrega manual por David.
-- Gate: acta de GLM sobre el head exacto + GO de David antes del merge.
+  `INTERCAMBIO/work/` a la espera de entrega manual por el responsable del proyecto.
+- Gate: acta de GLM sobre el head exacto + GO del responsable del proyecto antes del merge.
   Sin CI en el repo web: evidencia local y ferry, como en DW.1/DW.2.
 
 ## 5. Referencias

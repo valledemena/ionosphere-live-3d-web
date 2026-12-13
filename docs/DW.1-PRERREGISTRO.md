@@ -1,6 +1,6 @@
 # DW.1 — Pre-registro: revert de los toggles temporales de medición (web)
 
-> Estado: **PRE-REGISTRO** — pendiente de acta de GLM y GO de David antes
+> Estado: **PRE-REGISTRO** — pendiente de acta de GLM y GO del responsable del proyecto antes
 > de tocar código.
 > Repo: `valledemena/ionosphere-live-3d-web`. Baseline exacta:
 > **`f7771dafc93338aee4051f4efe90e64cc67134ce`** (`main`, commit de
@@ -16,7 +16,7 @@ con dos modificaciones temporales marcadas en el propio código como
 - `?atmo=off` condiciona `scene.add(atmo.mesh)`.
 
 El acta `0448` §6 fija que el marcador se cumple: **DW.1 = revert de los
-toggles**, con criterio binario, o David los reclama explícitamente como
+toggles**, con criterio binario, o el responsable del proyecto los reclama explícitamente como
 funcionalidad. No se ha reclamado: se revierten.
 
 ## 2. Cambio pre-registrado
@@ -51,7 +51,7 @@ dos condicionales y sus comentarios (+/− mínimo, sin cambios colaterales).
   con el diff y los logs antes del GO.
 - Evidencia: diff del fichero, salida de `grep`, logs de `build`, `lint` y
   `test`, y `git status` limpio aparte de `dev-r34.pid`.
-- Gate: acta de GLM sobre el head exacto del change + GO de David antes
+- Gate: acta de GLM sobre el head exacto del change + GO del responsable del proyecto antes
   del merge. Mismo patrón que R4; el hub documental sigue en el repo
   Android (`docs/TASKS.md`, `HANDOFF_ACTIVE.md`).
 

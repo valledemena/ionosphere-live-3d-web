@@ -405,7 +405,7 @@ export default function Home() {
               <span className="text-[9px] bg-cyan-400/20 rounded-full px-1.5 py-0.5">{IDEAS.length}</span>
             </button>
             <a
-              href="https://github.com/davidlopezsalvador/ionosphere-web"
+              href="https://github.com/valledemena"
               target="_blank"
               rel="noreferrer"
               className="text-slate-500 hover:text-slate-200 transition-colors p-2 rounded-xl hover:bg-white/5"

@@ -1,6 +1,6 @@
 # DW.2 — Pre-registro: higiene de test en la web (vitest y artefactos de build)
 
-> Estado: **PRE-REGISTRO** — pendiente de acta de GLM y GO de David antes
+> Estado: **PRE-REGISTRO** — pendiente de acta de GLM y GO del responsable del proyecto antes
 > de tocar código.
 > Repo: `valledemena/ionosphere-live-3d-web`. Head exacto:
 > **`0961a579b12c2a0e023315738c155c634a3ae0f5`** (`main`, tras DW.1).
@@ -59,7 +59,7 @@ Cualquier desviación (test duplicado, rc≠0, fichero inesperado) es
   `.next/` intacto), diff de los dos ficheros de configuración, salida
   de `git status`, y conteo de suites para demostrar que no aparece
   `.next/standalone`.
-- Gate: acta de GLM sobre el head exacto del change + GO de David antes
+- Gate: acta de GLM sobre el head exacto del change + GO del responsable del proyecto antes
   del merge, con el mismo patrón de DW.1. Sin CI en el repo web: la
   evidencia es local y se ferrya, como en DW.1.
 
